@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=PopcornFX Editor
+Name=PopcornFX
 Comment=Realtime visual effects editor
 Exec=popcornfx-editor
 Icon=com.popcornfx.PopcornFXEditor

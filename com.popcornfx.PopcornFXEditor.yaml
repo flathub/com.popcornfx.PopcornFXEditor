@@ -65,6 +65,8 @@ modules:
           type: rotating-url
           url: https://auth.popcornfx.com/ws/latest?channel=pkfx-stable-linux&v=2
           pattern: https://releases.popcornfx.com/([0-9.]+)_
+          is-main-source: true
+          release-url-template: https://wiki.popcornfx.com/changelog/$version
       - type: script
         commands:
           - cd /app/pk-editor/bin

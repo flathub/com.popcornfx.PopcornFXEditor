@@ -5,7 +5,7 @@
   <launchable type="desktop-id">com.popcornfx.PopcornFXEditor.desktop</launchable>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary=https://www.popcornfx.com/terms-and-conditions</project_license>
-  <name>PopcornFX Editor</name>
+  <name>PopcornFX</name>
   <summary>Realtime visual effects editor</summary>
   <developer id="com.popcornfx">
     <name>Persistant Studios</name>
@@ -17,6 +17,15 @@
     <p>PopcornFX - Persistant Studios develops a suite of tools dedicated to realtime visual effects creation along with ready-to-run mainstream Game Engine integrations (Unreal Engine, Unity, O3DE) and a Runtime simulation framework for custom integration.</p>
     <p>The PopcornFX Editor is a suite of tools dedicated to effects creation and management of related assets.</p>
   </description>
+  <requires>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <branding>
+    <color type="primary" scheme_preference="light">#009ACE</color>
+    <color type="primary" scheme_preference="dark">#114C5F</color>
+  </branding>
   <screenshots>
     <screenshot type="default">
       <image>https://downloads.popcornfx.com/flathub/1_EffectEditor_Layergraph.jpg</image>
@@ -45,57 +54,76 @@
   </screenshots>
   <releases>
     <release version="2.26.1.29469" date="2026-12-10">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.26.1.29469</url>
       <description></description>
     </release>
     <release version="2.26.0.29350" date="2026-12-02">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.26.0.29350</url>
       <description/>
     </release>
     <release version="2.25.4.29253" date="2026-11-26">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.25.4.29253</url>
       <description/>
     </release>
     <release version="2.25.2.27973" date="2026-09-17">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.25.2.27973</url>
       <description/>
     </release>
     <release version="2.25.1.27703" date="2026-08-20">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.25.1.27703</url>
       <description/>
     </release>
     <release version="2.24.2.26553" date="2026-04-23">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.24.2.26553</url>
       <description/>
     </release>
     <release version="2.24.1.26379" date="2026-04-09">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.24.1.26379</url>
       <description/>
     </release>
     <release version="2.23.4.25579" date="2026-02-05">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.23.4.25579</url>
       <description/>
     </release>
     <release version="2.23.2.25295" date="2025-12-19">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.23.2.25295</url>
       <description/>
     </release>
     <release version="2.22.5.24672" date="2025-10-09">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.22.5.24672</url>
       <description/>
     </release>
     <release version="2.22.4.24562" date="2025-09-26">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.22.4.24562</url>
       <description/>
     </release>
     <release version="2.22.3.24401" date="2025-08-28">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.22.3.24401</url>
       <description/>
     </release>
     <release version="2.22.2.24076" date="2025-07-24">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.22.2.24076</url>
       <description/>
     </release>
     <release version="2.22.1.23943" date="2025-07-03">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.22.1.23943</url>
       <description/>
     </release>
     <release version="2.21.4.23704" date="2025-06-04">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.21.4.23704</url>
       <description/>
     </release>
     <release version="2.21.3.23411" date="2025-05-06">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.21.3.23411</url>
       <description/>
     </release>
     <release version="2.21.2.23397" date="2025-03-27">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.21.2.23397</url>
       <description/>
     </release>
-    <release version="2.21.1.23070" date="2025-02-19"/>
+    <release version="2.21.1.23070" date="2025-02-19">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.21.1.23070</url>
+    </release>
   </releases>
   <content_rating type="oars-1.1">
     <content_attribute id="social-info">intense</content_attribute>

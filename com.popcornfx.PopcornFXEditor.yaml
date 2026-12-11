@@ -58,8 +58,8 @@ modules:
         path: icons/com.popcornfx.PopcornFXEditor.512.png
       - type: archive
         only-arches: [x86_64]
-        url: https://releases.popcornfx.com/2.26.0.29350_827/PopcornFX-Editor_v2.26.0.29350.tgz
-        sha256: be421b60ae4cc46cbf399f667c74e5f555bd04075d06a3d3972d176a1fd1b2c7
+        url: https://releases.popcornfx.com/2.26.1.29469_830/PopcornFX-Editor_v2.26.1.29469.tgz
+        sha256: 2bd461e33c9c5c9f3d148b0d7f2d0c56c67bec9aa8adbcaa3cda0c263612e621
         strip-components: 0
         x-checker-data:
           type: rotating-url

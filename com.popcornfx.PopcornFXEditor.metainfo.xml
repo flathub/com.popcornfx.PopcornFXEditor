@@ -53,9 +53,13 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.26.1.29469" date="2026-12-10">
+      <url type="details">https://wiki.popcornfx.com/changelog/2.26.1.29469</url>
+      <description></description>
+    </release>
     <release version="2.26.0.29350" date="2026-12-02">
       <url type="details">https://wiki.popcornfx.com/changelog/2.26.0.29350</url>
-      <description></description>
+      <description/>
     </release>
     <release version="2.25.4.29253" date="2026-11-26">
       <url type="details">https://wiki.popcornfx.com/changelog/2.25.4.29253</url>
